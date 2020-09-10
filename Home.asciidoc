@@ -1,0 +1,3 @@
+Welcome to the hs-dvr-telnet wiki!
+
+https://www.cnblogs.com/mmseh/p/6537924.html 雄迈摄像头研究笔记一:telnet的开启
